@@ -175,3 +175,6 @@ html:not(.js) .modes .seg{display:none}
 /* 스크립트를 끈 브라우저용 간단한 메뉴 (상단 바와 바닥글은 shell.js가 그림) */
 .nojs-nav{display:flex;flex-wrap:wrap;gap:8px 16px;padding-top:20px;padding-bottom:8px;font-size:14px}
 .nojs-nav a{color:var(--accent);text-decoration:none}
+
+/* 일본어·중국어는 띄어쓰기가 없어 keep-all이면 문장부호에서만 줄이 바뀜 → 글자 단위로 자연스럽게 */
+html:lang(ja) body,html:lang(zh) body{word-break:normal;line-break:strict}
