@@ -15,7 +15,7 @@
 (function(){
   var codes=["en", "ko", "ja", "es", "de", "fr", "zh-Hans", "zh-Hant"], page="support/", root="../", to=null, hash='';
   var frag=''; try{frag=decodeURIComponent(location.hash.slice(1));}catch(e){}
-  if(page==='privacy'&&frag){for(var k=0;k<codes.length;k++){var c=codes[k]; if(frag===c){to=c;break;} if(frag.indexOf(c+'-')===0){to=c;hash='#'+frag;break;}}}
+  if(page==='privacy/'&&frag){for(var k=0;k<codes.length;k++){var c=codes[k]; if(frag===c){to=c;break;} if(frag.indexOf(c+'-')===0){to=c;hash='#'+frag;break;}}}
   if(!to){
     try{var v=localStorage.getItem('forgeplayvp.language'); if(codes.indexOf(v)>=0) to=v;}catch(e){}
   }
